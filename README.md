@@ -1,31 +1,69 @@
-# Валерия Субботина — портфолио
 
-Статический сайт на HTML, CSS и JavaScript. Русская версия находится в index.html, английская — в en.html. Все изображения локальные. Для просмотра откройте index.html в браузере.
+# Valeria Subbotina — Developer Portfolio
 
-## Публикация на GitHub Pages
+![HTML5](https://img.shields.io/badge/HTML5-192633?style=for-the-badge&logo=html5&logoColor=7EE0D2)
+![CSS3](https://img.shields.io/badge/CSS3-192633?style=for-the-badge&logo=css&logoColor=7EE0D2)
+![JavaScript](https://img.shields.io/badge/JavaScript-192633?style=for-the-badge&logo=javascript&logoColor=7EE0D2)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-192633?style=for-the-badge&logo=github&logoColor=7EE0D2)
 
-1. В аккаунте Subbotina-Valeria создайте публичный репозиторий с именем subbotina-valeria.github.io или откройте существующий репозиторий сайта.
-2. Распакуйте архив. Поместите index.html, en.html, style.css, app.js, .nojekyll, README.md и каталог assets в корень ветки main. Проверьте, что index.html находится прямо в корне, без дополнительной папки.
-3. Откройте Settings → Pages. В Build and deployment выберите Deploy from a branch, ветку main и каталог / (root). Нажмите Save.
-4. Дождитесь успешного завершения pages build and deployment во вкладке Actions. Откройте https://subbotina-valeria.github.io/ и английскую версию по адресу /en.html.
+Personal developer portfolio showcasing my projects,
+technical skills, education and professional experience.
 
-## Локальный просмотр
+## 01 // Live website
 
-Откройте папку сайта в терминале и запустите `python3 -m http.server 3000`. В браузере откройте http://localhost:3000. Для автоматического копирования email браузеру нужен HTTPS или localhost и разрешение на запись в буфер. Если запись недоступна, сайт выделит адрес для ручного копирования.
+**[subbotina-valeria.github.io](https://subbotina-valeria.github.io/)**
 
-## Редактирование
+Available in two languages:
 
-- Тексты и ссылки находятся в двух HTML-файлах. При изменении проекта или контакта обновляйте обе версии. Идентификаторы разделов должны совпадать, чтобы переключение языка сохраняло раздел.
-- Цвета заданы переменными в начале style.css. Мобильные стили и поддержка уменьшенного движения находятся в конце файла.
-- В assets хранятся аватар, favicon, баннер для Open Graph, скриншоты приложений и четыре публичных баннера учебных проектов.
-- Для добавления резюме положите PDF в assets и добавьте ссылку на него в блок buttons в обеих версиях.
-- При смене домена обновите canonical, hreflang, og:url и og:image в обеих страницах.
+- [Russian](https://subbotina-valeria.github.io/)
+- [English](https://subbotina-valeria.github.io/en.html)
 
-## Источники
+## 02 // Features
 
-Профиль, стек, аватар и учебные баннеры: https://github.com/Subbotina-Valeria/Subbotina-Valeria. Аватар получен через публичное поле avatar_url профиля GitHub.
+- Custom Cyber Noir visual identity
+- Responsive desktop and mobile layouts
+- Bilingual interface
+- Project showcase
+- Technical skills and professional experience
+- Interactive navigation and contact links
+- SEO and Open Graph metadata
+- Reduced-motion support
 
-TaskFlow: https://github.com/Subbotina-Valeria/TaskFlow — docs/screenshots/dashboard-dark.png.
-FridgeFlow: https://github.com/Subbotina-Valeria/FridgeFlow — docs/screenshots/dashboard.png.
+## 03 // Tech stack
 
-Учебные карточки используют общие описания навыков и баннеры из публичного профиля. При обновлении этих карточек сохраняйте конфиденциальность материалов Школы 21.
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
+
+The website is built without external frameworks
+or server-side dependencies.
+
+## 04 // Project structure
+
+    .
+    ├── assets/       # Images and visual resources
+    ├── index.html    # Russian version
+    ├── en.html       # English version
+    ├── style.css     # Styling and responsive layouts
+    ├── app.js        # Interactive functionality
+    └── README.md
+
+## 05 // Run locally
+
+    python3 -m http.server 3000
+
+Open http://localhost:3000 in your browser.
+
+## 06 // Contact
+
+[![Email](https://img.shields.io/badge/Email-192633?style=for-the-badge&logo=gmail&logoColor=7EE0D2)](mailto:subbotinav.working@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-192633?style=for-the-badge&logo=github&logoColor=7EE0D2)](https://github.com/Subbotina-Valeria)
+[![Telegram](https://img.shields.io/badge/Telegram-192633?style=for-the-badge&logo=telegram&logoColor=7EE0D2)](https://t.me/sleepy_and_dreamy_Devil)
+[![VK](https://img.shields.io/badge/VK-192633?style=for-the-badge&logo=vk&logoColor=7EE0D2)](https://vk.ru/v.subbotina1)
+
+---
+
+<p align="center">
+  Building. Learning. Improving.
+</p>
